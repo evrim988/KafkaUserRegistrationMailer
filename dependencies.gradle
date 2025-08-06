@@ -1,0 +1,17 @@
+ext {
+    versions = [
+            springBoot: '3.3.0',
+            postgreSQL: '42.7.3',
+            lombok    : '1.18.32',
+            openApi   : '2.5.0'
+    ]
+    libs = [
+            springBootStarterWeb    : "org.springframework.boot:spring-boot-starter-web:${versions.springBoot}",
+            springBootStarterDataJpa: "org.springframework.boot:spring-boot-starter-data-jpa:${versions.springBoot}",
+            springBootStarterMail       : "org.springframework.boot:spring-boot-starter-mail:${versions.springBoot}",
+            postgreSQL              : "org.postgresql:postgresql:${versions.postgreSQL}",
+            lombok                  : "org.projectlombok:lombok:${versions.lombok}",
+            swaggerUI               : "org.springdoc:springdoc-openapi-starter-webmvc-ui:${versions.openApi}",
+            springKafka             : "org.springframework.kafka:spring-kafka"
+    ]
+}

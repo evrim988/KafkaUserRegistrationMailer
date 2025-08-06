@@ -1,0 +1,5 @@
+rootProject.name = 'KafkaUserRegistrationMailer'
+include 'AuthService'
+include 'UserService'
+include 'EmailService'
+
